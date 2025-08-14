@@ -6,6 +6,18 @@ After that, read on below to find out how to set up your editor for changing the
 If you are planning to make any changes that may affect the compilation of Lean itself, e.g. changes to the parser, elaborator, or compiler, you should first read about the [bootstrapping pipeline](bootstrap.md).
 You should not edit the `stage0` directory except using the commands described in that section when necessary.
 
+## Documentation
+
+### Kernel Documentation
+
+For developers working with the core kernel components:
+
+- **[Kernel Architecture](kernel.md)**: Comprehensive overview of the Lean 4 kernel, its data structures, and algorithms
+- **[Kernel API Reference](kernel-api.md)**: Detailed API documentation for kernel functions and classes  
+- **[Kernel Usage Examples](kernel-examples.md)**: Practical examples and patterns for using the kernel API
+
+These documents describe the foundational layer of Lean that handles type checking, expression manipulation, and core logical operations.
+
 ## Development Setup
 
 You can use any of the [supported editors](../setup.md) for editing the Lean source code.
